@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>timi2506's Repo</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --card: #131a26;
+    --border: #233046;
+    --text: #eef3fb;
+    --muted: #9aa9c0;
+    --accent: #3b82f6;
+    --accent-hover: #2563eb;
+    --zebra: #10b981;
+  }
+  * { box-sizing: border-box; }
+  body {
+    max-width: 46rem;
+    margin: 3rem auto;
+    padding: 0 1.25rem;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+  }
+  h1 { font-size: 2rem; margin: 0 0 0.4rem; }
+  .subtitle { color: var(--muted); margin: 0 0 1.75rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.25rem 0; }
+  .btn {
+    display: inline-block;
+    padding: 0.65rem 1.15rem;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    background: var(--accent);
+  }
+  .btn:hover { background: var(--accent-hover); }
+  .btn.zebra { background: var(--zebra); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.25rem 1.4rem;
+    margin: 1.5rem 0;
+  }
+  .pkg-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .pkg-name { font-size: 1.25rem; font-weight: 700; margin: 0; }
+  .badge {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background: rgba(59, 130, 246, 0.18);
+    color: #93c5fd;
+  }
+  code {
+    background: #0d131d;
+    border: 1px solid var(--border);
+    padding: 0.15rem 0.45rem;
+    border-radius: 6px;
+    font-size: 0.9em;
+    overflow-wrap: anywhere;
+  }
+  a { color: #60a5fa; }
+  .muted { color: var(--muted); font-size: 0.92rem; }
+</style>
+</head>
+<body>
+  <h1>timi2506's Repo</h1>
+  <p class="subtitle">Rootless iOS 15.0+ tweaks (<code>iphoneos-arm64</code>, universal <code>arm64</code> + <code>arm64e</code>).</p>
+
+  <div class="actions">
+    <a class="btn" href="sileo://source/https://timi2506.github.io/repo/">Add to Sileo</a>
+    <a class="btn zebra" href="zbra://sources/add/https://timi2506.github.io/repo/">Add to Zebra</a>
+  </div>
+
+  <p class="muted">Source URL: <code>https://timi2506.github.io/repo/</code></p>
+
+  <div class="card">
+    <div class="pkg-head">
+      <h2 class="pkg-name">FakeID</h2>
+      <span class="badge">v1.0.0 · Rootless iOS 15.0+</span>
+    </div>
+    <p class="muted"><code>com.timi2506.fakeid</code> · <code>arm64</code> + <code>arm64e</code></p>
+    <p>Software Face ID (TrueDepth 3D or front-camera Video Scan) and lock-screen PIN integrated with the native Lock Screen padlock UI.</p>
+    <p class="muted">Requires <strong>libSandy</strong> (<code>com.opa334.libsandy &gt;= 1.1.4</code>) — add <a href="https://opa334.github.io/">https://opa334.github.io/</a> in Sileo/Zebra if not already installed.</p>
+    <p class="muted">No native passcode, Secure Enclave Face ID, passcode-backed encryption, or Apple Pay support.</p>
+  </div>
+</body>
+</html>

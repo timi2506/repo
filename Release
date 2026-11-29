@@ -1,0 +1,16 @@
+Origin: timi2506's Repo
+Label: timi2506's Repo
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Rootless iOS 15.0+ tweaks by timi2506
+Date: Sun, 29 Nov 2026 01:02:19 GMT
+MD5Sum:
+ e24941d581f3a1a64ad9774138b10428 1056 Packages
+ dcefd657b0a5a910fa9e712522f1a81e 677 Packages.gz
+ db939cf90d1dfce5a14074672ecbc508 741 Packages.bz2
+SHA256:
+ a652990b024c723c0b408b79adafbc02e77eda5918ede109c7d1be008d2e1284 1056 Packages
+ 9e4c89e8952bafd2f42f2bf4fe8c515f35400b3dfa0d105743d54bd460c61c14 677 Packages.gz
+ 476a28cffcb799fe65081d6623ff54cda6f4fbefb055648ce6b2b839b93779f3 741 Packages.bz2

@@ -1,0 +1,18 @@
+Package: com.timi2506.fakeid
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: timi2506 <172171055+timi2506@users.noreply.github.com>
+Installed-Size: 772
+Depends: com.opa334.libsandy (>= 1.1.4), firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.skfallin.fakepassreborn, net.cadoth.fakepass, net.cadoth.fakepass.a12test, com.foxfort.checkl0ck, com.yourepo.plat-ykor.check4round, me.krit.lockdown, com.rpgfarm.a-shields, net.limneos.bioprotectxs-rootless
+Replaces: com.skfallin.fakepassreborn
+Filename: pool/com.timi2506.fakeid_1.0.0_iphoneos-arm64.deb
+Size: 82700
+MD5sum: 6f8bf85e1909e6c328f6ad8c2cc10fbc
+SHA1: 9ceab3526ee6fd85c83909741c2b87edd5741b07
+SHA256: 62e857e203b58f684e753d535d7527a3911ff91c2c1fc56bb4ac3b5064e52b7b
+Section: Tweaks
+Homepage: https://timi2506.github.io/repo/
+Description: Software Face ID (TrueDepth 3D or front camera Video Scan) and lock-screen PIN for rootless iOS 15.0-16.x. No native passcode, Secure Enclave Face ID, or Apple Pay support.
+Author: timi2506, alexia, skfallin
+Name: FakeID
