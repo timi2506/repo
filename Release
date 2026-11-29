@@ -5,12 +5,12 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Rootless iOS 15.0+ tweaks by timi2506
-Date: Sun, 29 Nov 2026 01:02:19 GMT
+Date: Sun, 29 Nov 2026 23:25:30 GMT
 MD5Sum:
- e24941d581f3a1a64ad9774138b10428 1056 Packages
- dcefd657b0a5a910fa9e712522f1a81e 677 Packages.gz
- db939cf90d1dfce5a14074672ecbc508 741 Packages.bz2
+ 8e71ff8d2e67267646b0cc094fff84a3 1701 Packages
+ 34a50350570a24f8de61081f662bf1e2 868 Packages.gz
+ 54ca26ef98e6ae94e0133f0362cb6a2c 989 Packages.bz2
 SHA256:
- a652990b024c723c0b408b79adafbc02e77eda5918ede109c7d1be008d2e1284 1056 Packages
- 9e4c89e8952bafd2f42f2bf4fe8c515f35400b3dfa0d105743d54bd460c61c14 677 Packages.gz
- 476a28cffcb799fe65081d6623ff54cda6f4fbefb055648ce6b2b839b93779f3 741 Packages.bz2
+ e56e01f3c4ec03c9c0a0401c129641666c76a6e8f48fc383c70f6c813f90dffb 1701 Packages
+ d12f2dd35bddf1401ac950a5971f53807d1cb99979af1a7298b4e28c4daa040d 868 Packages.gz
+ 30a6c711538a9c557ebf32828bc7b798833a24107deacbba1bd8f17cf05f7823 989 Packages.bz2

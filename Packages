@@ -16,3 +16,21 @@ Homepage: https://timi2506.github.io/repo/
 Description: Software Face ID (TrueDepth 3D or front camera Video Scan) and lock-screen PIN for rootless iOS 15.0-16.x. No native passcode, Secure Enclave Face ID, or Apple Pay support.
 Author: timi2506, alexia, skfallin
 Name: FakeID
+
+Package: com.timi2506.sirilegacy13
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: timi2506 <172171055+timi2506@users.noreply.github.com>
+Installed-Size: 544
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: pool/com.timi2506.sirilegacy13_1.0.0_iphoneos-arm64.deb
+Size: 75174
+MD5sum: 5d9134a1a8b8788ed0f85550a309b7a3
+SHA1: c2171b02c7efdfb67f2b817de09bc9099203c762
+SHA256: 19d4a1eac6f81bf0a4dfcd5de825290a107e0ffb92579a0f301246c8bb6a86d9
+Section: Tweaks
+Homepage: https://timi2506.github.io/repo/
+Description: Restores the iOS 13 full-screen Siri UI on iOS 15-16
+Author: timi2506
+Name: SiriLegacy13
+
